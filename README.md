@@ -1,65 +1,58 @@
-# Spotify Web Player Clone
+# YouTube Homepage Clone
 
-A Spotify-inspired **Web Player Landing Page** built using **HTML5** and **CSS3**. This project recreates the look and feel of Spotify's desktop web player, including the sidebar, music player, playlists, navigation bar, and responsive UI.
+A frontend clone of the YouTube homepage built using **HTML5** and **CSS3**. This project recreates the desktop interface of YouTube, including the navigation bar, search section, sidebar, category filters, and responsive video grid.
 
 ## 📂 Project Structure
 
 ```text
-Project_spotify_page/
-├── spotify/
-│   └── Project.html
+YouTube_Clone/
+├── Youtube.html
 ├── style.css
-├── logo.png
-├── library_icon.png
-├── backward_icon.png
-├── forward_icon.png
-├── album-img1.jpeg
-├── card1img.jpeg
-├── card2img.jpeg
-├── card3img.jpeg
-├── card4img.jpeg
-├── card5img.jpeg
-├── card6img.jpeg
-├── player_icon1.png
-├── player_icon2.png
-├── player_icon3.png
-├── player_icon4.png
-├── player_icon5.png
+├── youtube.png
+├── profile.jpg
+├── chan1.jpeg
+├── pic1.jpeg
+├── pic2.jpeg
+├── pic3.jpg
+├── thumb1.avif
+├── thumb2.jpg
+├── thumb3.avif
 └── README.md
 ```
 
-## 🎵 Project Overview
+## 🎥 Project Overview
 
-This project is a frontend clone of Spotify's desktop web player built entirely with HTML and CSS.
+This project focuses on recreating the YouTube desktop homepage using only HTML and CSS.
 
 ### Features
 
-- 🎧 Spotify-inspired user interface
-- 📂 Sidebar navigation
-- 📚 Your Library section
-- 🎵 Music player with playback controls
-- 💿 Playlist and album cards
-- 📌 Sticky top navigation bar
-- 🎨 Hover effects and smooth styling
-- 📱 Basic responsive design
+- 📺 YouTube-inspired homepage
+- 🔍 Functional search form
+- 🎙️ Voice search button
+- 📂 Responsive sidebar navigation
+- 🎯 Category filter bar
+- 🎬 Video card layout
+- 👤 User profile section
+- 📜 Scrollable content area
+- ✨ Hover effects and modern UI styling
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
-- Font Awesome Icons
-- Google Fonts (Open Sans)
+- Font Awesome
+- Google Fonts (Roboto)
 
 ## 📸 Components
 
-- Navigation Sidebar
-- Your Library
-- Sticky Navigation Bar
-- Recently Played Section
-- Trending Music Section
-- Featured Charts
-- Music Player
-- Volume & Playback Controls
+- Fixed Header Navigation
+- Search Bar
+- Sidebar Navigation
+- Category Filter Strip
+- Video Grid
+- Video Cards
+- Channel Information
+- Profile Section
 
 ## 🚀 How to Run
 
@@ -67,33 +60,32 @@ This project is a frontend clone of Spotify's desktop web player built entirely 
 
 2. Open the project folder.
 
-3. Navigate to the `spotify` folder.
+3. Open `Youtube.html` in your browser.
 
-4. Open `Project.html` in your browser.
-
-Or use the **Live Server** extension in VS Code.
+Or use the **Live Server** extension in VS Code for a better development experience.
 
 ## 📚 What I Learned
 
-- Building complex layouts using Flexbox
-- Positioning elements with CSS
-- Creating reusable UI components
+- Building responsive layouts using Flexbox
+- Creating fixed navigation bars
+- Designing modern card layouts
+- Styling forms and search bars
+- Custom scrollbar styling
 - Using Font Awesome icons
-- Working with custom fonts
-- Designing responsive layouts
-- Styling input range sliders
-- Creating a fixed music player interface
+- Implementing hover effects
+- Organizing reusable UI components
 
 ## 📈 Future Improvements
 
 - Add JavaScript functionality
-- Play/Pause music interaction
-- Responsive design for mobile devices
-- Playlist switching
-- Dark/Light theme support
-- Audio playback support
-- Animations and transitions
+- Responsive layout for tablets and mobile devices
+- Dark/Light theme toggle
+- Dynamic video loading
+- Sidebar collapse functionality
+- Search suggestions
+- Video player page
+- Playlist page
 
 ---
 
-⭐ This project is part of my web development learning journey. More frontend projects will be added as I continue improving my skills.
+⭐ This project is part of my web development learning journey. More frontend projects and UI clones will be added as I continue improving my frontend development skills.
